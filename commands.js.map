@@ -1,0 +1,1 @@
+{"version":3,"file":"commands.js","mappings":"AAEAA,OAAOC,QAAQ","sources":["webpack://rulesentry-office-add-on/./src/commands/commands.ts"],"sourcesContent":["/* global Office */\r\n\r\nOffice.onReady(() => {\r\n  // Office.js is ready.\r\n});\r\n"],"names":["Office","onReady"],"sourceRoot":""}
